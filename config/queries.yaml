@@ -1,0 +1,30 @@
+months_back: 6
+limit_per_request: 100
+max_pages_per_query: 15
+request_sleep_seconds: 1.0
+subreddits:
+  - uber
+  - lyft
+  - uberdrivers
+  - lyftdrivers
+  - rideshare
+  - all
+brands:
+  uber:
+    queries:
+      - '"uber driver" distracted'
+      - '"uber driver" texting'
+      - '"uber driver" phone'
+      - '"uber driver" scrolling'
+      - '"uber driver" "not paying attention"'
+      - '"uber driver" "eyes off the road"'
+      - 'uber distracted driving'
+  lyft:
+    queries:
+      - '"lyft driver" distracted'
+      - '"lyft driver" texting'
+      - '"lyft driver" phone'
+      - '"lyft driver" scrolling'
+      - '"lyft driver" "not paying attention"'
+      - '"lyft driver" "eyes off the road"'
+      - 'lyft distracted driving'
